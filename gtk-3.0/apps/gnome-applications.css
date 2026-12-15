@@ -374,13 +374,13 @@ EPreviewPane .entry {
  * gnome-bluetooth *
  *******************/
 GtkEntry.entry.pin-entry {
-	font: regular 50;
+	font-size: 50px; font-weight: normal;
 	padding-left: 25px;
 	padding-right: 25px;
 }
 
 GtkLabel.pin-label {
-	font: regular 50;
+	font-size: 50px; font-weight: normal;
 }
 /*********************
  * Nemo File Manager *

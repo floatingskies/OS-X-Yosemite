@@ -1,10 +1,10 @@
-{ 
-   "cinnamon-theme": {
-   "name": "New-Minty", 
-   "author": "zagortenay333", 
-   "version": "",
-   "type":   "custom",
-   "thumbnail": "thumbnail.png", 
-   "url": "" 
+{
+    "cinnamon-theme": {
+        "name": "OS X Yosemite",
+        "author": "B00merang Project",
+        "version": "2.0",
+        "type": "custom",
+        "thumbnail": "thumbnail.png",
+        "url": "https://github.com/B00merang-Project/OS-X-Yosemite"
     }
 }
